@@ -1,6 +1,6 @@
 _This article is geared towards helping the readers to find the best shoes for standing all day men's. It is essential to pick the right product for you to be comfortable as you stand all day. So, to help you with that goal, I will provide the needed information throughout this post. Continue reading and learn more!_
 
-<p align="center"><img src="https://bodyshape101.com/wp-content/uploads/2017/03/Best-Shoes-For-Standing-All-Day.jpg" alt="Best Shoes for Standing All Day Men's"/></p>
+<p align="center"><img src="https://i.imgur.com/kvoJyEn.jpg" alt="Best Shoes for Standing All Day Men's"/></p>
 
 When it comes to looking for the best shoes for standing all day men’s, there could be a variety of quality brands to choose from. However, because of that vast options, it would be a big help that you attain all the information as well as benefits from every brand in order to help you make the right decision.
  
