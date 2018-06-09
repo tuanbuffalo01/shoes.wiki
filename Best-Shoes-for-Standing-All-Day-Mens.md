@@ -1,4 +1,4 @@
-_This article is geared towards helping the readers to find the best shoes for standing all day men's. It is essential to pick the right product for you to be comfortable as you stand all day. So, to help you with that goal, I will provide the needed information throughout this post. Continue reading and learn more!_
+_This article is geared towards helping the readers to find the [best shoes for standing all day mens](https://github.com/tuanbuffalo01/shoes/wiki/Best-Shoes-for-Standing-All-Day-Mens). It is essential to pick the right product for you to be comfortable as you stand all day. So, to help you with that goal, I will provide the needed information throughout this post. Continue reading and learn more!_
 
 <p align="center"><img src="https://i.imgur.com/kvoJyEn.jpg" alt="Best Shoes for Standing All Day Men's"/></p>
 
@@ -64,7 +64,7 @@ Also, there is a need to make sure that you have the right amount of fit and cus
 
 Q: What can I do to attain similar cushioning as of a sneaker, but my job needs a more formal leather looking shoe?
 
-A: Of course, some employers would require you to come with a proper look. This does not mean that you will have to uncomfortable the entire day. Good to know that some leather options could offer excellent cushioning with the use of higher quality materials. 
+A: Of course, some employers would require you to come with a proper look. This does not mean that you will have to uncomfortable the entire day. Good to know that some leather options could offer excellent cushioning with the use of higher quality materials.  You can see more [best shoes for standing all day nike](https://sites.google.com/view/bestshoesforstandingallday/nike) reviews.
 
 ## **Reviews of the Best Shoes for Standing All Day Men’s**
 
@@ -135,7 +135,7 @@ When it comes to quality shoes for standing all day men's, the NIKE Mens All Out
 
 The thin layer on the Zoom Air unit's top and Premium Cushion foam forefoot offer springy and soft, but responsive cushioning through a supportive feel. If you want to keep comfortable and stay active, these shoes are ideally designed for you. Those who want the shoes for looks can also benefit from wearing them as you can easily pair them with t-shirt and jeans. 
 
-So far, the pitfall of NIKE Mens All Out is the lack of breathability. Some wearers also complained the unstable feeling while doing their runs.
+So far, the pitfall of NIKE Mens All Out is the lack of breathability. Some wearers also complained the unstable feeling while doing their runs. Read more [best shoes for standing all day women](https://gitlab.com/sheilaanderson/shoes/wikis/Best-Shoes-for-Standing-All-Day-Womens) from the experts
 
 |Pros|Cons|
 |----|----|
